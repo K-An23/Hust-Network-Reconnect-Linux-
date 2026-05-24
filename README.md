@@ -149,5 +149,9 @@ sudo journalctl -u campus-network -f
 
 ### 常见问题
 1. **Permission denied**: 确保 `chromedriver` 文件位于你的家目录 (`/home/<user>/`) 且有执行权限 (`chmod +x`)。
-2. **SessionNotCreatedException**: 通常是因为 Chrome 版本与驱动版本不匹配，请重新运行 `init_driver.py`。
+2. **SessionNotCreatedException**: 通常是因为 Chrome 版本与驱动版本不匹配，请重新运行 `init_driver.py`。这里需要说明，如果 Chrome 自动更新了，那么自动重连将会因为本地驱动和浏览器版本不匹配而失败，因此建议直接停止 Chrome 的更新。
+```
+sudo apt-mark hold google-chrome-stable
+```
+
 3. **Login Failed**: 检查网页元素 ID (`username`, `pwd`, `loginLink`) 是否与学校当前页面一致。
