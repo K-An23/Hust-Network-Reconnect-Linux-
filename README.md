@@ -1,6 +1,6 @@
 # Campus Network Auto-Login (HUST)
 
-本项目用于在 Ubuntu Server 环境下，通过 Selenium + Chrome 实现华中科技大学（HUST）校园网的自动认证与断线重连。
+本项目用于在 Ubuntu Server 环境下，通过 Selenium + Chrome 实现华中科技大学（HUST）校园网的自动认证与断线重连。本项目仅适用于 Linux 环境， Windows环境的自动重连可参见 https://github.com/K-An23/Hust-Network-Reconnect
 
 ## ⚠️ 重要提示：配置前请阅读
 
